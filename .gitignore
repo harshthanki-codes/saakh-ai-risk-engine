@@ -1,0 +1,11 @@
+venv/ 
+1venv/ 
+*.dll 
+*.lib 
+*.pyd 
+*.csv 
+*.jpg 
+*.jpeg 
+*.png 
+__pycache__/ 
+data/ 
